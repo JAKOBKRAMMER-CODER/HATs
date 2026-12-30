@@ -108,14 +108,14 @@ input[type=text]:focus,textarea:focus{box-shadow:0 0 0 5px #3457e822}
 
 <section class="mail">
 <p>Vorschläge gehen auch direkt per E-Mail an:</p>
-<p class="addr">HAT@impulswechsler.de</p>
+<p class="addr">jakob@twotigers.de</p>
 <button type="button" class="alt" id="copyMail">Adresse kopieren</button>
 <p style="margin-top:1rem">Website: <a href="https://impulswechsler.de" target="_blank" rel="noopener" style="color:inherit">impulswechsler.de</a></p>
 <p id="mailStatus" role="status"></p>
 </section>
 </main>
 <script>
-const MAIL = "HAT@impulswechsler.de";
+const MAIL = "jakob@twotigers.de";
 const $ = id => document.getElementById(id);
 const form = $("f"), status = $("status");
 document.querySelector(".pins").innerHTML = Array.from({length: 40}, (_, i) => `<i style="--i:${i % 20}"></i>`).join("");
